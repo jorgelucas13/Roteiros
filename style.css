@@ -1,0 +1,190 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    border: 0;
+    font-family: "Roboto Condensed", sans-serif;
+}
+    body {
+      font-family: Arial, sans-serif;
+      background: #dee0e2;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background: #1961cc;
+      color: white;
+      padding: 10px;
+      border-bottom: 4px solid #2563eb;
+    }
+    header button{
+      background-color: #ffffff;
+      padding: 10px;
+      border: 1px solid #141635;
+      border-radius: 8px;
+      font-weight: bold;
+      color: #333;
+    }
+    header button:hover{
+      background-color: #4580da;
+      border: 1px solid #ffffff;
+      color: #ffffff;
+    }
+
+    .card button{
+      background-color: transparent;
+      padding: 2px;
+      border: 1px solid #333;
+    }
+    .card button:hover{
+      background-color: #333;
+      color: #fff;
+    }
+    .cabecalho{
+      max-width: 100%;
+      justify-self: center;
+      font-size: 16px;
+      text-align: center;
+    }
+
+    .cabecalho h1{
+      font-size: 22px;
+    }
+
+    .caixa-texto-titulo{
+      font-size: 16px;
+      background-color: transparent;
+      overflow: hidden;     /* esconde a barra de rolagem */
+      resize: none;      /* permite aumentar/diminuir altura */
+      border: 1px solid #ccc;
+      padding: 4px;
+      border-radius: 8px;
+      width: 150px;
+      height: 26px;
+    }
+    .container {
+      max-width: 1000px;
+      min-width: 100%;
+      margin: 0px;
+      padding: 0 15px;
+      display: flex;
+      gap: 20px;
+    }
+
+main.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 300px; /* três colunas grandes + calendário estreito */
+  gap: 20px;
+  padding: 10px 20px;
+}
+
+.coluna {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 100%;
+}
+
+section {
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+section h1 {
+  font-size: 22px;
+  margin-bottom: 0;
+}
+
+section p {
+  margin: 0;
+}
+
+h2 {
+  background: #1961cc;
+  color: #fff;
+  padding: 5px;
+  font-size: 16px;
+}
+
+    .box {
+      background: white;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+      margin-bottom: 15px;
+      transition: transform 0.2s;
+    }
+
+    .box:hover {
+      transform: translateY(-2px);
+    }
+
+    .titulo {
+      font-size: 1.2rem;
+      color: #1961cc;
+      margin-bottom: 10px;
+        font-weight: bold;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+aside .box {
+  border: 1px solid #ccc;
+  padding: 10px;
+  font-size: 14px;
+}
+
+aside p{
+  font-size: 16px;
+  margin: 8px 0px;
+  text-align: center;
+}
+
+.caixa-texto {
+  width: 100%;          /* ocupa a largura da coluna */
+  overflow: hidden;     /* esconde a barra de rolagem */
+  resize: none;      /* permite aumentar/diminuir altura */
+  padding: 10px;
+  background: #f5f5f5;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.materia-select {
+  margin-top: 5px;
+  padding: 5px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.area{
+  text-align: center;
+}
+
+.data-avaliacao  {
+  padding: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #333;
+}
+
+
+@media print {
+  body * {
+    visibility: hidden; /* Esconde tudo */
+  }
+
+  .printable, .printable * {
+    visibility: visible; /* Mostra apenas o card marcado para imprimir */
+  }
+
+  .printable {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+}

@@ -1,0 +1,2853 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="style.css">
+  <title>Roteiro Avaliação</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <header>
+    <button onclick="limparTudo()">Limpar Tudo</button>
+  </header>
+
+  <!-- 6 ANO MANHA -->
+<div class="card" id="6-ano-manha-roteiro">
+  <button onclick="imprimirCard('6-ano-manha-roteiro')">Imprimir</button>
+      <section class="cabecalho">
+        <h1>Escola Santa Angélica</h1>
+        <p>Roteiro para Avaliação – <textarea class="caixa-texto-titulo" id="titulo"></textarea></p>
+        <p>6º Ano - Manhã</p>
+      </section>
+
+ <main class="container">
+    <!-- Coluna 1 -->
+    <div class="coluna box">
+
+      <section>
+        <h2>LINGUAGENS</h2>
+        <strong>GRAMÁTICA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>REDAÇÃO</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>LEITURA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>ARTE</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>INGLÊS</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+    </div>
+
+    <div class="coluna box">
+      <section>
+        <h2>CIÊNCIAS DA NATUREZA</h2>
+        <strong>CIÊNCIAS</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+        </section>
+
+      <section>
+        <h2>CIÊNCIAS HUMANAS</h2>
+        <strong>HISTÓRIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>GEOGRAFIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>FILOSOFIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+      
+    </div>
+
+    <!-- Coluna 2 -->
+    <div class="coluna box">
+
+      <section>
+        <h2>MATEMÁTICA</h2>
+        <strong>ÁLGEBRA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>GEOMETRIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+    </div>
+
+    <!-- Coluna 3 -->
+    <aside>
+  <div class="box">
+    <div class="titulo">CALENDÁRIO DAS AVALIAÇÕES</div>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <div class="area">
+  <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> </div>
+    </p>
+
+    <p style="color:#1961cc; font-weight:bold; text-align:center; margin-top:10px;">Boa Prova!</p>
+  </div>
+</aside>
+
+  </main>
+</div>
+
+
+
+  <!-- 7 ANO MANHA -->
+<div class="card" id="7-ano-manha-roteiro">
+  <button onclick="imprimirCard('7-ano-manha-roteiro')">Imprimir</button>
+      <section class="cabecalho">
+        <h1>Escola Santa Angélica</h1>
+        <p>Roteiro para Avaliação – <textarea class="caixa-texto-titulo" id="titulo"></textarea></p>
+        <p>7º Ano - Manhã</p>
+      </section>
+
+ <main class="container">
+    <!-- Coluna 1 -->
+    <div class="coluna box">
+
+      <section>
+        <h2>LINGUAGENS</h2>
+        <strong>GRAMÁTICA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>REDAÇÃO</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>LEITURA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>ARTE</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>INGLÊS</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+    </div>
+
+    <div class="coluna box">
+      <section>
+        <h2>CIÊNCIAS DA NATUREZA</h2>
+        <strong>CIÊNCIAS</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+        </section>
+
+      <section>
+        <h2>CIÊNCIAS HUMANAS</h2>
+        <strong>HISTÓRIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>GEOGRAFIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>FILOSOFIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+      
+    </div>
+
+    <!-- Coluna 2 -->
+    <div class="coluna box">
+
+      <section>
+        <h2>MATEMÁTICA</h2>
+        <strong>ÁLGEBRA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>GEOMETRIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+    </div>
+
+    <!-- Coluna 3 -->
+    <aside>
+  <div class="box">
+    <div class="titulo">CALENDÁRIO DAS AVALIAÇÕES</div>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <div class="area">
+  <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Artes</option>
+        <option>Filosofia</option>
+      </select> </div>
+    </p>
+
+    <p style="color:#1961cc; font-weight:bold; text-align:center; margin-top:10px;">Boa Prova!</p>
+  </div>
+</aside>
+
+  </main>
+</div>
+
+
+
+ <!-- 8 ANO MANHA -->
+<div class="card" id="8-ano-manha-roteiro">
+  <button onclick="imprimirCard('8-ano-manha-roteiro')">Imprimir</button>
+      <section class="cabecalho">
+        <h1>Escola Santa Angélica</h1>
+        <p>Roteiro para Avaliação – <textarea class="caixa-texto-titulo" id="titulo"></textarea></p>
+        <p>8º Ano - Manhã</p>
+      </section>
+
+ <main class="container">
+    <!-- Coluna 1 -->
+    <div class="coluna box">
+
+      <section>
+        <h2>LINGUAGENS</h2>
+        <strong>GRAMÁTICA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>REDAÇÃO</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>LEITURA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>INGLÊS</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+    </div>
+
+    <div class="coluna box">
+      <section>
+        <h2>CIÊNCIAS DA NATUREZA</h2>
+        <strong>CIÊNCIAS</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+        </section>
+
+      <section>
+        <h2>CIÊNCIAS HUMANAS</h2>
+        <strong>HISTÓRIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>GEOGRAFIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>FILOSOFIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+      
+    </div>
+
+    <!-- Coluna 2 -->
+    <div class="coluna box">
+
+      <section>
+        <h2>MATEMÁTICA</h2>
+        <strong>ÁLGEBRA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>GEOMETRIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+    </div>
+
+    <!-- Coluna 3 -->
+    <aside>
+  <div class="box">
+    <div class="titulo">CALENDÁRIO DAS AVALIAÇÕES</div>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <div class="area">
+  <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> </div>
+    </p>
+
+    <p style="color:#1961cc; font-weight:bold; text-align:center; margin-top:10px;">Boa Prova!</p>
+  </div>
+</aside>
+
+  </main>
+</div>
+
+
+
+ <!-- 9 ANO MANHA -->
+<div class="card" id="9-ano-manha-roteiro">
+  <button onclick="imprimirCard('9-ano-manha-roteiro')">Imprimir</button>
+      <section class="cabecalho">
+        <h1>Escola Santa Angélica</h1>
+        <p>Roteiro para Avaliação – <textarea class="caixa-texto-titulo" id="titulo"></textarea></p>
+        <p>9º Ano - Manhã</p>
+      </section>
+
+ <main class="container">
+    <!-- Coluna 1 -->
+    <div class="coluna box">
+
+      <section>
+        <h2>LINGUAGENS</h2>
+        <strong>GRAMÁTICA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>REDAÇÃO</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>LEITURA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>INGLÊS</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+    </div>
+
+    <div class="coluna box">
+      <section>
+        <h2>CIÊNCIAS DA NATUREZA</h2>
+        <strong>FÍSICA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+        </section>
+
+        <strong>QUÍMICA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+        </section>
+
+        <strong>BIOLOGIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+        </section>
+
+      <section>
+        <h2>CIÊNCIAS HUMANAS</h2>
+        <strong>HISTÓRIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>GEOGRAFIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>FILOSOFIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+      
+    </div>
+
+    <!-- Coluna 2 -->
+    <div class="coluna box">
+
+      <section>
+        <h2>MATEMÁTICA</h2>
+        <strong>ÁLGEBRA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>GEOMETRIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+    </div>
+
+    <!-- Coluna 3 -->
+    <aside>
+  <div class="box">
+    <div class="titulo">CALENDÁRIO DAS AVALIAÇÕES</div>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <div class="area">
+  <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> </div>
+    </p>
+
+    <p style="color:#1961cc; font-weight:bold; text-align:center; margin-top:10px;">Boa Prova!</p>
+  </div>
+</aside>
+
+  </main>
+</div>
+
+
+
+ <!-- 6 ANO TARDE -->
+<div class="card" id="6-ano-tarde-roteiro">
+  <button onclick="imprimirCard('6-ano-tarde-roteiro')">Imprimir</button>
+      <section class="cabecalho">
+        <h1>Escola Santa Angélica</h1>
+        <p>Roteiro para Avaliação – <textarea class="caixa-texto-titulo" id="titulo"></textarea></p>
+        <p>6º Ano - Tarde</p>
+      </section>
+
+ <main class="container">
+    <!-- Coluna 1 -->
+    <div class="coluna box">
+
+      <section>
+        <h2>LINGUAGENS</h2>
+        <strong>GRAMÁTICA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>REDAÇÃO</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>LEITURA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>ARTE</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>INGLÊS</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+    </div>
+
+    <div class="coluna box">
+      <section>
+        <h2>CIÊNCIAS DA NATUREZA</h2>
+        <strong>CIÊNCIAS</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+        </section>
+
+      <section>
+        <h2>CIÊNCIAS HUMANAS</h2>
+        <strong>HISTÓRIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>GEOGRAFIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>FILOSOFIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+      
+    </div>
+
+    <!-- Coluna 2 -->
+    <div class="coluna box">
+
+      <section>
+        <h2>MATEMÁTICA</h2>
+        <strong>ÁLGEBRA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>GEOMETRIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+    </div>
+
+    <!-- Coluna 3 -->
+    <aside>
+  <div class="box">
+    <div class="titulo">CALENDÁRIO DAS AVALIAÇÕES</div>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <div class="area">
+  <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> </div>
+    </p>
+
+    <p style="color:#1961cc; font-weight:bold; text-align:center; margin-top:10px;">Boa Prova!</p>
+  </div>
+</aside>
+
+  </main>
+</div>
+
+
+
+ <!-- 7 ANO TARDE -->
+<div class="card" id="7-ano-tarde-roteiro">
+  <button onclick="imprimirCard('7-ano-tarde-roteiro')">Imprimir</button>
+      <section class="cabecalho">
+        <h1>Escola Santa Angélica</h1>
+        <p>Roteiro para Avaliação – <textarea class="caixa-texto-titulo" id="titulo"></textarea></p>
+        <p>7º Ano - Tarde</p>
+      </section>
+
+ <main class="container">
+    <!-- Coluna 1 -->
+    <div class="coluna box">
+
+      <section>
+        <h2>LINGUAGENS</h2>
+        <strong>GRAMÁTICA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>REDAÇÃO</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>LEITURA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>ARTE</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>INGLÊS</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+    </div>
+
+    <div class="coluna box">
+      <section>
+        <h2>CIÊNCIAS DA NATUREZA</h2>
+        <strong>CIÊNCIAS</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+        </section>
+
+      <section>
+        <h2>CIÊNCIAS HUMANAS</h2>
+        <strong>HISTÓRIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>GEOGRAFIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>FILOSOFIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+      
+    </div>
+
+    <!-- Coluna 2 -->
+    <div class="coluna box">
+
+      <section>
+        <h2>MATEMÁTICA</h2>
+        <strong>ÁLGEBRA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>GEOMETRIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+    </div>
+
+    <!-- Coluna 3 -->
+    <aside>
+  <div class="box">
+    <div class="titulo">CALENDÁRIO DAS AVALIAÇÕES</div>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <div class="area">
+  <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+      </select> </div>
+    </p>
+
+    <p style="color:#1961cc; font-weight:bold; text-align:center; margin-top:10px;">Boa Prova!</p>
+  </div>
+</aside>
+
+  </main>
+</div>
+
+
+
+ <!-- 8 ANO TARDE -->
+<div class="card" id="8-ano-tarde-roteiro">
+  <button onclick="imprimirCard('8-ano-tarde-roteiro')">Imprimir</button>
+      <section class="cabecalho">
+        <h1>Escola Santa Angélica</h1>
+        <p>Roteiro para Avaliação – <textarea class="caixa-texto-titulo" id="titulo"></textarea></p>
+        <p>8º Ano - Tarde</p>
+      </section>
+
+ <main class="container">
+    <!-- Coluna 1 -->
+    <div class="coluna box">
+
+      <section>
+        <h2>LINGUAGENS</h2>
+        <strong>GRAMÁTICA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>REDAÇÃO</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>LEITURA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>INGLÊS</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+    </div>
+
+    <div class="coluna box">
+      <section>
+        <h2>CIÊNCIAS DA NATUREZA</h2>
+        <strong>CIÊNCIAS</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+        </section>
+
+      <section>
+        <h2>CIÊNCIAS HUMANAS</h2>
+        <strong>HISTÓRIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>GEOGRAFIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>FILOSOFIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+      
+    </div>
+
+    <!-- Coluna 2 -->
+    <div class="coluna box">
+
+      <section>
+        <h2>MATEMÁTICA</h2>
+        <strong>ÁLGEBRA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>GEOMETRIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+    </div>
+
+    <!-- Coluna 3 -->
+    <aside>
+  <div class="box">
+    <div class="titulo">CALENDÁRIO DAS AVALIAÇÕES</div>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <div class="area">
+  <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Ciências</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> </div>
+    </p>
+
+    <p style="color:#1961cc; font-weight:bold; text-align:center; margin-top:10px;">Boa Prova!</p>
+  </div>
+</aside>
+
+  </main>
+</div>
+
+
+
+ <!-- 9 ANO TARDE -->
+<div class="card" id="9-ano-tarde-roteiro">
+  <button onclick="imprimirCard('9-ano-tarde-roteiro')">Imprimir</button>
+      <section class="cabecalho">
+        <h1>Escola Santa Angélica</h1>
+        <p>Roteiro para Avaliação – <textarea class="caixa-texto-titulo" id="titulo"></textarea></p>
+        <p>9º Ano - Tarde</p>
+      </section>
+
+ <main class="container">
+    <!-- Coluna 1 -->
+    <div class="coluna box">
+
+      <section>
+        <h2>LINGUAGENS</h2>
+        <strong>GRAMÁTICA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>REDAÇÃO</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>LEITURA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>INGLÊS</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+    </div>
+
+    <div class="coluna box">
+      <section>
+        <h2>CIÊNCIAS DA NATUREZA</h2>
+        <strong>FÍSICA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+        </section>
+
+        <strong>QUÍMICA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+        </section>
+
+        <strong>BIOLOGIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+        </section>
+
+      <section>
+        <h2>CIÊNCIAS HUMANAS</h2>
+        <strong>HISTÓRIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>GEOGRAFIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>FILOSOFIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+      
+    </div>
+
+    <!-- Coluna 2 -->
+    <div class="coluna box">
+
+      <section>
+        <h2>MATEMÁTICA</h2>
+        <strong>ÁLGEBRA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+
+      <section>
+        <strong>GEOMETRIA</strong>
+        <textarea class="caixa-texto" oninput="ajustarAltura(this)"></textarea>
+      </section>
+    </div>
+
+    <!-- Coluna 3 -->
+    <aside>
+  <div class="box">
+    <div class="titulo">CALENDÁRIO DAS AVALIAÇÕES</div>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <div class="area">
+  <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select>
+    </p>
+
+    <p>
+  <input type="date" class="data-avaliacao">
+  <span class="dia-semana" style="font-weight:bold; margin-left:8px;"></span><br>
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> / 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> 
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> /
+      <select class="materia-select">
+        <option value=""></option>
+        <option>Física</option>
+        <option>Química</option>
+        <option>Biologia</option>
+        <option>Inglês</option>
+        <option>História</option>
+        <option>Geometria</option>
+        <option>Matemática</option>
+        <option>Geografia</option>
+        <option>Leitura</option>
+        <option>Gramática</option>
+        <option>Reescrita</option>
+        <option>Filosofia</option>
+      </select> </div>
+    </p>
+
+    <p style="color:#1961cc; font-weight:bold; text-align:center; margin-top:10px;">Boa Prova!</p>
+  </div>
+</aside>
+
+  </main>
+</div>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script>
+
+  const caixasTitulo = document.querySelectorAll('[id="titulo"]');
+
+  caixasTitulo.forEach((caixa) => {
+    caixa.addEventListener('input', (e) => {
+      const valor = e.target.value;
+      // atualiza as outras
+      caixasTitulo.forEach((c) => {
+        if (c !== e.target) {
+          c.value = valor;
+        }
+      });
+    });
+  });
+
+function ajustarAltura(el) {
+  el.style.height = 'auto';           // reseta a altura
+  el.style.height = el.scrollHeight + 'px'; // ajusta à altura do conteúdo
+};
+
+function atualizarOpcoes(area) {
+    // pega os selects dentro da área
+    const selects = area.querySelectorAll('.materia-select');
+
+    // pega todas as matérias já selecionadas nesse grupo
+    const selecionadas = Array.from(selects)
+      .map(s => s.value)
+      .filter(v => v !== '');
+
+    selects.forEach(select => {
+      const atual = select.value;
+
+      Array.from(select.options).forEach(option => {
+        if (option.value === '') return;
+
+        if (selecionadas.includes(option.value) && option.value !== atual) {
+          option.disabled = true;
+        } else {
+          option.disabled = false;
+        }
+      });
+    });
+  }
+
+  // pega todas as áreas e adiciona eventos
+  document.querySelectorAll('.area').forEach(area => {
+    const selects = area.querySelectorAll('.materia-select');
+    selects.forEach(select => {
+      select.addEventListener('change', () => atualizarOpcoes(area));
+    });
+  });
+
+  const dias = [
+  'Domingo',
+  'Segunda-feira',
+  'Terça-feira',
+  'Quarta-feira',
+  'Quinta-feira',
+  'Sexta-feira',
+  'Sábado'
+];
+
+// pega todos os inputs de data
+document.querySelectorAll('.data-avaliacao').forEach((input, index) => {
+  // pega o span correspondente (mesma ordem)
+  const span = document.querySelectorAll('.dia-semana')[index];
+
+  input.addEventListener('change', () => {
+    if (input.value) {
+      const data = new Date(input.value + 'T00:00');
+      span.textContent = `(${dias[data.getDay()]})`;
+    } else {
+      span.textContent = '';
+    }
+  });
+});
+
+
+function prepararCard(card) {
+  const campos = card.querySelectorAll('textarea, input');
+  campos.forEach(el => {
+    // cria div simulando o textarea/input
+    const div = document.createElement('div');
+    div.className = 'textarea-simulada';
+
+    let valor = el.value;
+
+    // se for input type="date", formata para dd/mm/aaaa
+    if (el.type === 'date' && valor) {
+      const partes = valor.split('-'); // [aaaa, mm, dd]
+      valor = `${partes[2]}/${partes[1]}/${partes[0]}`;
+    }
+
+    div.innerText = valor;
+
+    // copia estilo básico
+    const style = window.getComputedStyle(el);
+    div.style.cssText = `
+      display: inline-block;          /* fica na mesma linha */
+      width: auto;                    /* largura só do conteúdo */
+      min-width: ${style.width};      /* garante espaço mínimo */
+      height: ${style.height};
+      font-family: ${style.fontFamily};
+      font-size: ${style.fontSize};
+      line-height: ${style.lineHeight};
+      padding: ${style.padding};
+      border: ${style.border};
+      box-sizing: ${style.boxSizing};
+      white-space: pre-wrap;
+      overflow-wrap: break-word;
+      vertical-align: middle;         /* alinha verticalmente */
+    `;
+
+    el.style.display = 'none';
+    el.parentNode.insertBefore(div, el);
+  });
+}
+
+function restaurarCard(card) {
+  // remove as divs simuladas
+  card.querySelectorAll('.textarea-simulada').forEach(div => {
+    const textarea = div.nextElementSibling;
+    if (textarea && textarea.tagName.toLowerCase() === 'textarea') {
+      textarea.style.display = 'block'; // mostra novamente a textarea
+    }
+    div.remove(); // remove div simulada
+  });
+}
+
+async function imprimirCard(id) {
+  const { jsPDF } = window.jspdf;
+  const card = document.getElementById(id);
+
+  prepararCard(card); // substitui textareas por divs
+  const canvas = await html2canvas(card, { scale: 2 });
+  const imgData = canvas.toDataURL('image/png');
+
+  const pdf = new jsPDF({
+    orientation: 'landscape',
+    unit: 'px',
+    format: [canvas.width, canvas.height]
+  });
+
+  pdf.addImage(imgData, 'PNG', 0, 0, canvas.width, canvas.height);
+  pdf.save(`${id}.pdf`);
+
+  restaurarCard(card); // volta tudo ao normal
+}
+
+function salvarAutomaticamente() {
+  const dados = {};
+
+  document.querySelectorAll('textarea').forEach((ta, i) => {
+    dados['textarea-' + i] = ta.value;
+  });
+
+  document.querySelectorAll('input').forEach((input, i) => {
+    dados['input-' + i] = input.value;
+  });
+
+  document.querySelectorAll('select').forEach((select, i) => {
+    dados['select-' + i] = select.value;
+  });
+
+  localStorage.setItem('dadosCard', JSON.stringify(dados));
+}
+
+// Restaura os dados salvos
+function restaurarTudo() {
+  const dados = JSON.parse(localStorage.getItem('dadosCard') || '{}');
+
+  document.querySelectorAll('textarea').forEach((ta, i) => {
+    if (dados['textarea-' + i] !== undefined) ta.value = dados['textarea-' + i];
+  });
+
+  document.querySelectorAll('input').forEach((input, i) => {
+    if (dados['input-' + i] !== undefined) input.value = dados['input-' + i];
+  });
+
+  document.querySelectorAll('select').forEach((select, i) => {
+    if (dados['select-' + i] !== undefined) select.value = dados['select-' + i];
+  });
+}
+
+// Limpa todos os dados
+function limparTudo() {
+  if (confirm('Tem certeza que quer limpar todos os dados?')) {
+    localStorage.removeItem('dadosCard');
+
+    document.querySelectorAll('textarea').forEach(ta => ta.value = '');
+    document.querySelectorAll('input').forEach(input => input.value = '');
+    document.querySelectorAll('select').forEach(select => select.value = '');
+  }
+}
+
+// Adiciona listeners para salvar automaticamente ao digitar ou selecionar
+function adicionarListeners() {
+  document.querySelectorAll('textarea, input, select').forEach(el => {
+    el.addEventListener('input', salvarAutomaticamente);
+    el.addEventListener('change', salvarAutomaticamente);
+  });
+}
+
+// Inicializa
+window.addEventListener('load', () => {
+  restaurarTudo();
+  adicionarListeners();
+});
+
+</script>
+
+
+</body>
+</html>
