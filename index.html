@@ -2906,6 +2906,7 @@ function restaurarTudo() {
 
   document.querySelectorAll('textarea').forEach((ta, i) => {
     if (dados['textarea-' + i] !== undefined) ta.value = dados['textarea-' + i];
+    ajustarAltura(ta); // ajusta altura logo após restaurar
   });
 
   document.querySelectorAll('input').forEach((input, i) => {
@@ -2933,6 +2934,9 @@ function adicionarListeners() {
   document.querySelectorAll('textarea, input, select').forEach(el => {
     el.addEventListener('input', salvarAutomaticamente);
     el.addEventListener('change', salvarAutomaticamente);
+    if (el.tagName.toLowerCase() === 'textarea') {
+      el.addEventListener('input', () => ajustarAltura(el));
+    }
   });
 }
 
